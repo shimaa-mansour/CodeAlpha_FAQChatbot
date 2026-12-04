@@ -1,0 +1,54 @@
+[
+  {
+    "question": "What is Artificial Intelligence?",
+    "answer": "Artificial Intelligence is the field of building systems that perform tasks that normally need human intelligence, such as understanding language, recognizing images and making decisions."
+  },
+  {
+    "question": "What is Machine Learning?",
+    "answer": "Machine Learning is a branch of AI where models learn patterns from data instead of being programmed with explicit rules."
+  },
+  {
+    "question": "What is Deep Learning?",
+    "answer": "Deep Learning is a type of machine learning that uses neural networks with many layers to learn from large amounts of data."
+  },
+  {
+    "question": "What is a neural network?",
+    "answer": "A neural network is a model made of connected layers of units. It adjusts the weights of the connections during training."
+  },
+  {
+    "question": "What is the difference between supervised and unsupervised learning?",
+    "answer": "Supervised learning trains on labeled data. Unsupervised learning finds patterns in data that has no labels."
+  },
+  {
+    "question": "What is overfitting?",
+    "answer": "Overfitting happens when a model memorizes the training data and performs poorly on new data. More data and regularization help reduce it."
+  },
+  {
+    "question": "What is Natural Language Processing?",
+    "answer": "Natural Language Processing (NLP) is the area of AI that helps computers understand and generate human language."
+  },
+  {
+    "question": "What is Computer Vision?",
+    "answer": "Computer Vision is the area of AI that lets computers understand images and videos, for example object detection."
+  },
+  {
+    "question": "What is TF-IDF?",
+    "answer": "TF-IDF scores how important a word is in a document: frequent in that document but rare across the other documents."
+  },
+  {
+    "question": "What is cosine similarity?",
+    "answer": "Cosine similarity measures how close two vectors are by the angle between them. This chatbot uses it to find the best matching question."
+  },
+  {
+    "question": "What is Python?",
+    "answer": "Python is a high-level programming language that is widely used in AI, data science and web development."
+  },
+  {
+    "question": "What is an embedded system?",
+    "answer": "An embedded system is a computer built into a device to do a dedicated job, such as a car controller or a smart sensor."
+  },
+  {
+    "question": "What is Physical AI?",
+    "answer": "Physical AI is AI that senses and acts in the real world through machines such as robots and autonomous vehicles."
+  }
+]
